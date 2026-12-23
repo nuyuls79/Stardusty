@@ -1,0 +1,120 @@
+<resources>
+    <string name="app_name">Stardusty TV</string>
+
+    <!-- Brand & Navigation -->
+    <string name="brand_tagline">Bioskop Ruang Tamu • Layar Besar</string>
+    <string name="brand_url_badge">stardusty.net</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_stream">Streaming</string>
+    <string name="nav_bookmarks">Favorit</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="nav_remote_help">Panduan Remote</string>
+
+    <!-- Home Hub -->
+    <string name="hero_kicker">ANDROID TV • 1080P &amp; 4K</string>
+    <string name="hero_title">Nonton Film, Serial, Anime &amp; K-Drama</string>
+    <string name="hero_subtitle">Streaming langsung dari stardusty.net dengan kursor remote virtual, pelindung popup otomatis, dan mode layar penuh sinematik.</string>
+    <string name="action_start_streaming">Mulai Streaming</string>
+    <string name="action_resume_watching">Lanjutkan Tontonan</string>
+    <string name="action_open_menu">Menu TV</string>
+    <string name="action_close_menu">Tutup Menu</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_forward">Maju</string>
+    <string name="action_reload">Muat Ulang</string>
+    <string name="action_go_home">Beranda TV</string>
+    <string name="action_add_bookmark">Simpan Favorit</string>
+    <string name="action_remove_bookmark">Hapus Favorit</string>
+    <string name="action_fullscreen_hide">Sembunyikan Bar</string>
+    <string name="action_mode_cursor">Kursor Remote</string>
+    <string name="action_mode_scroll">Mode Gulir</string>
+    <string name="action_clear_history">Hapus Riwayat</string>
+    <string name="action_clear_cache">Bersihkan Cache</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="action_open_site_home">Halaman Utama</string>
+
+    <!-- Status & Badges -->
+    <string name="status_online">Terhubung</string>
+    <string name="status_offline">Tidak ada internet</string>
+    <string name="status_loading">Memuat stardusty.net…</string>
+    <string name="status_popup_blocked">Popup iklan diblokir</string>
+    <string name="status_bookmark_saved">Ditambahkan ke Favorit</string>
+    <string name="status_bookmark_removed">Dihapus dari Favorit</string>
+    <string name="status_cache_cleared">Cache browser dibersihkan</string>
+    <string name="status_history_cleared">Riwayat tontonan dibersihkan</string>
+    <string name="status_mode_cursor_on">Mode Kursor Aktif (D-pad gerakkan kursor, OK klik)</string>
+    <string name="status_mode_scroll_on">Mode Gulir Aktif (D-pad gulir halaman)</string>
+    <string name="status_exit_prompt">Tekan Kembali sekali lagi untuk keluar</string>
+    <string name="status_fullscreen_hint">Tekan Kembali untuk keluar dari layar penuh</string>
+    <string name="status_media_play">Putar</string>
+    <string name="status_media_pause">Jeda</string>
+    <string name="status_media_forward">+10 detik</string>
+    <string name="status_media_rewind">-10 detik</string>
+
+    <!-- Quick Hub Cards -->
+    <string name="section_quick_access">Akses Cepat</string>
+    <string name="section_favorites">Daftar Favorit</string>
+    <string name="section_recent">Baru Ditonton</string>
+    <string name="section_remote_tips">Pintasan Remote Control TV</string>
+
+    <string name="card_resume_label">TERAKHIR DIBUKA</string>
+    <string name="card_popup_guard">Pelindung Popup</string>
+    <string name="card_popup_guard_on">Aktif</string>
+    <string name="card_popup_guard_off">Nonaktif</string>
+    <string name="card_display_zoom">Zoom Layar TV</string>
+    <string name="card_android_compat">Android 6.0+ TV</string>
+    <string name="card_desktop_mode">Desktop HD</string>
+    <string name="card_tv_mode">Smart TV</string>
+    <string name="card_mobile_mode">Seluler</string>
+
+    <!-- Empty States -->
+    <string name="empty_bookmarks_title">Belum ada film favorit</string>
+    <string name="empty_bookmarks_desc">Saat membuka halaman film di stardusty.net, tekan tombol Menu TV lalu pilih Simpan Favorit.</string>
+    <string name="empty_history_title">Riwayat tontonan kosong</string>
+    <string name="empty_history_desc">Halaman film, anime, atau serial yang kamu buka akan muncul di sini supaya mudah dilanjutkan.</string>
+
+    <!-- Error State -->
+    <string name="error_load_title">Gagal memuat halaman</string>
+    <string name="error_load_desc">Pastikan Android TV terhubung ke internet dan stardusty.net dapat diakses dari jaringanmu.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan Stardusty TV</string>
+    <string name="settings_subtitle">Optimalkan kenyamanan streaming untuk layar besar dan remote kontrol.</string>
+    <string name="setting_auto_launch_title">Langsung buka stardusty.net saat start</string>
+    <string name="setting_auto_launch_desc">Lewati Beranda TV dan langsung tampilkan halaman streaming ketika aplikasi dibuka.</string>
+    <string name="setting_popup_guard_title">Pelindung Popup &amp; Redirect</string>
+    <string name="setting_popup_guard_desc">Blokir tab iklan atau pengalihan tak diinginkan agar navigasi remote TV tetap aman.</string>
+    <string name="setting_keep_screen_on_title">Layar selalu menyala saat streaming</string>
+    <string name="setting_keep_screen_on_desc">Mencegah Android TV masuk mode tidur atau screensaver ketika sedang menonton.</string>
+    <string name="setting_cursor_speed_title">Kecepatan Kursor Remote</string>
+    <string name="setting_zoom_title">Skala Tampilan (Zoom TV)</string>
+    <string name="setting_user_agent_title">Mode Browser</string>
+    <string name="setting_home_url_title">Alamat Situs Utama</string>
+    <string name="setting_reset_url">Reset ke stardusty.net</string>
+    <string name="setting_save_url">Simpan Alamat</string>
+    <string name="setting_data_title">Data &amp; Penyimpanan</string>
+    <string name="setting_blocked_count">Popup diblokir sesi ini: %1$d</string>
+    <string name="setting_device_info">Kompatibilitas: Android 6.0 (API 23) ke atas • Remote D-Pad &amp; Layar Sentuh</string>
+
+    <!-- Remote Help -->
+    <string name="help_title">Panduan Remote Control TV</string>
+    <string name="help_dpad_title">Tombol Arah (D-Pad)</string>
+    <string name="help_dpad_desc">Pada Mode Kursor, menggerakkan penunjuk Stardusty di seluruh layar. Pada Mode Gulir, menggulir halaman ke atas dan bawah.</string>
+    <string name="help_ok_title">Tombol OK / Enter</string>
+    <string name="help_ok_desc">Menekan tombol, tautan, atau pemutar video tepat di posisi kursor virtual.</string>
+    <string name="help_menu_title">Tombol Menu / Tahan OK</string>
+    <string name="help_menu_desc">Membuka atau menutup panel Menu TV di sisi kiri layar untuk ganti mode kursor, bookmark, zoom, dan navigasi.</string>
+    <string name="help_back_title">Tombol Kembali (Back)</string>
+    <string name="help_back_desc">Keluar dari video layar penuh, menutup panel menu, atau kembali ke halaman web sebelumnya.</string>
+    <string name="help_media_title">Tombol Media Remote</string>
+    <string name="help_media_desc">Putar/Jeda, Maju (+10 detik), dan Mundur (-10 detik) langsung mengontrol video HTML5 yang sedang aktif.</string>
+    <string name="help_tip_fullscreen">Tips: Jika tombol fullscreen di situs sulit diklik, arahkan Kursor Remote ke ikon kotak penuh di sudut kanan bawah pemutar video lalu tekan OK.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_backdrop">Latar belakang sinematik Stardusty TV</string>
+    <string name="cd_tv_banner">Banner Stardusty TV</string>
+    <string name="cd_open_drawer">Buka panel kontrol TV</string>
+    <string name="cd_toggle_cursor">Ganti mode kursor dan gulir</string>
+    <string name="cd_bookmark_item">Buka tautan favorit</string>
+    <string name="cd_delete_item">Hapus item</string>
+</resources>

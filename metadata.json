@@ -1,0 +1,6 @@
+{
+  "name": "Stardusty TV",
+  "description": "Aplikasi streaming film, serial, anime, dan K-drama stardusty.net untuk Android TV dengan dukungan remote control dan layar besar (Android 6+).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
